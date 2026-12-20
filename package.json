@@ -33,7 +33,7 @@
     "esbuild": "^0.25.0",
     "jsdom": "^26.0.0",
     "puppeteer": "^24.43.1",
-    "typescript": "^5.9.0",
+    "typescript": "^7.0.2",
     "vitest": "^3.0.0"
   }
 }
