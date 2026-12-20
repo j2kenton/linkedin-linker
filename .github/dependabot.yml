@@ -5,6 +5,13 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    ignore:
+      # TypeScript 7 removed moduleResolution node10, which tsconfig.json uses.
+      - dependency-name: "typescript"
+        versions: [">=7"]
+      # vitest 5 needs a newer esbuild than this repo pins.
+      - dependency-name: "vitest"
+        versions: [">=5"]
     groups:
       minor-and-patch:
         update-types:
