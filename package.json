@@ -28,9 +28,9 @@
     "verify": "npm run check-types && npm run build:store && npm run generate:store-baseline && npm run verify:store-baseline && npm run build && npm run test"
   },
   "devDependencies": {
-    "@types/chrome": "^0.0.260",
-    "chrome-webstore-upload-cli": "^4.0.1",
-    "esbuild": "^0.25.0",
+    "@types/chrome": "^0.3.10",
+    "chrome-webstore-upload-cli": "^4.0.2",
+    "esbuild": "^0.28.2",
     "jsdom": "^26.0.0",
     "puppeteer": "^24.43.1",
     "typescript": "^5.9.0",
