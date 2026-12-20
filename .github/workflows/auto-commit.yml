@@ -23,7 +23,7 @@ jobs:
           echo "## Last Updated: $(date)" >> README.md
 
       - name: Auto commit changes
-        uses: stefanzweifel/git-auto-commit-action@v5
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: 'Auto commit: Update timestamp'
           file_pattern: '*.md'
